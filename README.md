@@ -19,4 +19,4 @@ skin microbiome and skin quality. Our study provides insights into different mic
 approaches to improve our understanding of the skin microbiome’s interplay with skin quality but
 also highlights the need for larger, comprehensive research to further understand the microbiome’s
 role in dermatology.
-The study was conducted at the Center for Translational Microbiome Research in collaboration with Skinome skin care company.
+ The study was conducted at the Center for Translational Microbiome Research at Karolinska Institutet in collaboration with Skinome skin care company.
